@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package render_me.v1;
+
+service CallbackService {
+  rpc Heartbeat(HeartbeatRequest) returns (HeartbeatResponse);
+  rpc ListJobs(ListJobsRequest) returns (ListJobsResponse);
+}
+
+message HeartbeatRequest {
+  string machine_id = 1;
+}
+
+message HeartbeatResponse {
+}
